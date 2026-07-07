@@ -1,0 +1,13 @@
+{
+  "C_Cpp.default.cppStandard": "c++26",
+  "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+  "C_Cpp.default.compilerPath": "cl.exe",
+  "C_Cpp.default.compilerArgs": [
+    "/std:c++latest",
+    "/W4",
+    "/permissive-",
+    "/Zc:__cplusplus",
+    "/EHsc",
+    "/utf-8"
+  ]
+}
